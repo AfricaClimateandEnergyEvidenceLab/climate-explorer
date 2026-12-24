@@ -2,7 +2,7 @@
 
 A free, interactive page that shows which activities release greenhouse gases in each African country. Demo version.
 
-Made by Francisca Zacharia John, founder of [ACEEL, the African Climate and Energy Evidence Lab](https://aceelafrica.blogspot.com/). Contact: aceel.info@gmail.com
+Made by Francisca Zacharia John, founder of [ACEEL, the African Climate and Energy Evidence Lab](https://www.aceel.org/). Contact: aceel.info@gmail.com
 
 ## Files
 
