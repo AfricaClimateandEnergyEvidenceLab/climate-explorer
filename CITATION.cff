@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+type: software
+title: "Climate Activity Explorer"
+version: "1.0"
+abstract: "A free web tool that shows which activities cause emissions in African countries, and lists government climate policies and targets with their sources. Demo version."
+authors:
+  - name: "ACEEL"
+    website: "https://www.aceel.org"
+    email: "aceel.info@gmail.com"
+license: CC-BY-NC-4.0
+url: "https://africaclimateandenergyevidencelab.github.io/climate-explorer/"
+repository-code: "https://github.com/africaclimateandenergyevidencelab/climate-explorer"
+keywords:
+  - Africa
+  - greenhouse gas emissions
+  - climate policy
+  - emissions by sector
