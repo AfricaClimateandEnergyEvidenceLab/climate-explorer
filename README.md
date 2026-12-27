@@ -8,6 +8,7 @@ Made by Francisca Zacharia John, founder of [ACEEL, the African Climate and Ener
 
 - `index.html`: the whole page
 - `data.csv`: the figures used, one row per country
+- `policies.csv`: the policy list and national emissions targets, with sources
 - `preview.png`: picture for the website
 
 ## Data sources
@@ -16,6 +17,8 @@ Made by Francisca Zacharia John, founder of [ACEEL, the African Climate and Ener
 - Second land estimate: Global Carbon Budget, through Our World in Data, CC BY 4.0. https://github.com/owid/co2-data
 - Climate vulnerability: ND-GAIN Country Index, University of Notre Dame. https://gain-new.crc.nd.edu/ranking/vulnerability
 
+- Promises: national climate plans sent to the UN and national energy plans, linked in `policies.csv`. The targets for Mozambique and Sierra Leone come from a published summary: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1816888/full
+
 ## Changes made to the data
 
 Greenhouse gases were added together for each activity. Activity names were simplified. Land figures are averages for 2021 to 2025. Sudan and South Sudan are combined, as in EDGAR.
@@ -23,3 +26,5 @@ Greenhouse gases were added together for each activity. Activity names were simp
 ## Limits
 
 These are estimates and can differ from national reports. The sliders are simple arithmetic and leave out cost, time and links between activities.
+
+The policy list isn't complete. Policies for transport, farming, forests, industry and waste cover all 54 countries, but we didn't add every measure in every plan. National targets cover all 54 too. The UN's list of active plans doesn't show Libya's 2026 plan. The column "Checked in the plan" shows which entries were read in the original document.
