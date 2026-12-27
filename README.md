@@ -18,6 +18,7 @@ Made by Francisca Zacharia John, founder of [ACEEL, the African Climate and Ener
 - Climate vulnerability: ND-GAIN Country Index, University of Notre Dame. https://gain-new.crc.nd.edu/ranking/vulnerability
 
 - Promises: national climate plans sent to the UN and national energy plans, linked in `policies.csv`. The targets for Mozambique and Sierra Leone come from a published summary: https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1816888/full
+- Electricity made in each country, by source: Our World in Data, from Ember and the Energy Institute, CC BY 4.0. https://github.com/owid/energy-data
 
 ## Changes made to the data
 
